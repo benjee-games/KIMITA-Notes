@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193e36">
+  <title>KIMITA Notes</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <img src="./icon-192.png" width="40" height="40" alt="">
+    <strong>KIMITA Notes</strong>
+    <span id="offline" role="status"></span>
+  </header>
+  <main>
+    <h1><label for="note">Meine Notiz</label></h1>
+    <p>Nur in diesem Browser gespeichert. Bitte keine persönlichen Daten eingeben.</p>
+    <noscript>Zum Schreiben ist JavaScript erforderlich.</noscript>
+    <section aria-label="Notizblock">
+      <textarea id="note" disabled placeholder="Was möchtest du festhalten?" autocomplete="off" spellcheck="false"></textarea>
+      <footer>
+        <span id="status" role="status">Speicher wird geöffnet …</span>
+        <button disabled>Speichern</button>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
